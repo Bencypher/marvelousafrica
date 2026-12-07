@@ -292,15 +292,25 @@ fill: #FFC107;
     gap: 10px;
 }
 .grid-item1{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+
+}
+.content-image{
+    width: 100%;
+    height: 75%;
     position: relative;
     overflow: hidden;
+
 }
-.grid-item1::before{
+.content-image::before{
     content:"";
     top:0;
     left:0;
     position: absolute;
-    background: linear-gradient(rgba(20, 20, 20, 0.295), rgba(0, 0, 0, 0.253)), url(img/heavy1.jpeg);
+    background-image:url(img/heavy1.jpeg);
     background-size: cover;
     background-position: center;
     transition: transform 0.4s ease;
@@ -308,23 +318,53 @@ fill: #FFC107;
     height: 100%;
     z-index: 1;
 
-
+}
+.content-rite{
+    width:100%;
+    height: 25%;
+    background-color: #001033;
+    border-top:2px solid #e6ad00;
 }
 
-.grid-item1:hover::before{
+.content-rite h4{
+    color: #ffffff;
+    font-size: 25px;
+    padding-top: 10px;
+    margin: 0;
+    text-align: center;
+}
+.content-rite p{
+    color: #ffffff;
+    font-size: 16px;
+    padding:10px;
+    margin: 0;
+    text-align: center;
+}
+
+
+.content-image:hover::before{
     transform: scale(1.1);
 }
 .grid-item2{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+
+}
+.content-image1{
+    width: 100%;
+    height: 75%;
     position: relative;
     overflow: hidden;
 
 }
-.grid-item2::before{
+.content-image1::before{
     content:"";
     top:0;
     left:0;
     position: absolute;
-    background: linear-gradient(rgba(20, 20, 20, 0.295), rgba(0, 0, 0, 0.253)), url(img/electrician.jpg);
+    background-image:url(img/electrician.jpg);
     background-size: cover;
     background-position: center;
     transition: transform 0.4s ease;
@@ -333,49 +373,74 @@ fill: #FFC107;
     z-index: 1;
 
 }
+.content-rite{
+    width:100%;
+    height: 25%;
+    background-color: #001033;
+    border-top:2px solid #e6ad00;
+}
 
-.grid-item2:hover::before{
+.content-image1:hover::before{
     transform: scale(1.1);
 }
 .grid-item3{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+
+}
+.content-image2{
+    width: 100%;
+    height: 75%;
     position: relative;
     overflow: hidden;
 
 }
-.grid-item3::before{
+.content-image2::before{
     content:"";
     top:0;
     left:0;
     position: absolute;
-    background: linear-gradient(rgba(20, 20, 20, 0.295), rgba(0, 0, 0, 0.253)), url(img/sewing.jpg);
-    background-size: cover;
-    background-position: center;
+        background-image:url(img/sewing.jpg);
+        background-size: cover;
+        background-position: center;
     transition: transform 0.4s ease;
     width: 100%;
     height: 100%;
     z-index: 1;
 
 }
+.content-rite{
+    width:100%;
+    height: 25%;
+    background-color: #001033;
+    border-top:2px solid #e6ad00;
+}
 
-.grid-item3:hover::before{
+.content-image2:hover::before{
     transform: scale(1.1);
 }
 .grid-item4{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+
+
+}
+.content-image3{
+    width: 100%;
+    height: 75%;
     position: relative;
     overflow: hidden;
 
 }
-
-.grid-item4:hover::before{
-    transform: scale(1.1);
-}
-
-.grid-item4::before{
+.content-image3::before{
     content:"";
     top:0;
     left:0;
     position: absolute;
-    background: linear-gradient(rgba(20, 20, 20, 0.295), rgba(0, 0, 0, 0.253)), url(img/fabrication.jpg);
+    background-image:url(img/fabrication.jpg);
     background-size: cover;
     background-position: center;
     transition: transform 0.4s ease;
@@ -384,30 +449,15 @@ fill: #FFC107;
     z-index: 1;
 
 }
-
-.content {
-  position: relative;
-  z-index: 2; /* Sits on top of the background image */
-  color: white;
-  text-align: start;
-  background: rgba(0, 0, 0, 0.4); /* Optional: darkens bg for text readability */
-  width: 100%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: end;
-
+.content-rite{
+    width:100%;
+    height: 25%;
+    background-color: #001033;
+    border-top:2px solid #e6ad00;
 }
 
-.content p{
-    padding-left: 10px;
-    padding-right: 10px;
-    padding-bottom: 15px;
-    font-size: 18px;
-}
-
-.content h4{
-    font-size: 24px;
+.content-image3:hover::before{
+    transform: scale(1.1);
 }
 
 .buff {
@@ -497,7 +547,7 @@ fill: #FFC107;
     height: 100%;
 }
 .mjy {
-    background-image: url(img/jare.jpg);
+    background-image: url(img/Kwame.jpg);
     background-position: center;
     background-size: cover;
     width: 80px;
@@ -505,6 +555,43 @@ fill: #FFC107;
     border-radius: 50%;
     margin-left: 40px;
 }
+.mjy1 {
+    background-image: url(img/chukwudi.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-left: 40px;
+}
+.mjy2 {
+    background-image: url(img/Ama.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-left: 40px;
+}
+.mjy3 {
+    background-image: url(img/Folarin.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-left: 40px;
+}
+.mjy4 {
+    background-image: url(img/gift.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-left: 40px;
+}
+
 .wording {
     width: 70%;
     display: flex;
